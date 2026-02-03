@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Red Hat Display", sans-serif;
+    font-size: 16px;
+    background-image: url(images/pattern-background-desktop.svg);
+    background-repeat: no-repeat;
+    background-color: hsl(225, 100%, 94%);
+    text-align: center;
+
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    width: 350px;
+    margin: 80px auto;
+    border-radius: 20px;
+    background-color: white;
+    box-shadow: 5px 5px 25px hsl(224, 23%, 55%);
+    overflow: hidden;
+}
+
+/* Typography */
+h1 {
+    font-size: 22px;
+    margin-top: 30px;
+   
+}
+
+.subscription-plan span, h1 {
+ color: hsl(223, 47%, 23%);
+ font-weight: 900;
+}
+
+p{
+    font-weight: 500;
+    font-size: 14px;
+    color: hsl(224, 23%, 55%);
+    padding: 0 20px;
+}
+
+.subscription {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    width: 300px;
+    margin: auto;
+    background-color: hsl(225, 100%, 98%);
+    border-radius: 15px;
+    padding: 10px;
+
+}
+
+/* fix */
+.subscription a {
+    justify-self: flex-end; 
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer; 
+}
+.subscription a:hover, .subscription a:focus, .subscription a:active{
+color: #9188E1;
+text-decoration: none;
+}
+
+
+
+/* Buttons */
+
+button {
+    width: 300px;
+    padding: 10px;
+    font-family: "Red Hat Display";
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.proceed-btn {
+    background-color: hsl(245, 75%, 52%);
+    color: white;
+    box-shadow: 0px 4px 15px hsl(223, 47%, 23%);
+    margin: 20px 0 5px 0;
+}
+.proceed-btn:hover, .proceed-btn:focus, .proceed-btn:active {
+    background-color: #766CF1;
+    box-shadow: 0px 4px 15px #766CF1;
+
+}
+.cancel-btn {
+    color:hsl(224, 23%, 55%);
+    margin-bottom: 40px;
+    margin-top: 8px;
+    background: none;
+}
+
+.cancel-btn:hover, .cancel-btn:focus, .cancel-btn:active {
+    color: black;
+}
